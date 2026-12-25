@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Dataran — Voxel Survival",
+  "description": "Game survival dataran rendah 3D bergrafis voxel simpel hanya dengan langit dan tanah, dilengkapi analog, tombol lompat, lari, dan jongkok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
